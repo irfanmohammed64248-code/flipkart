@@ -124,7 +124,7 @@ class _CartState extends State<Cart> {
               children: [
                 Image.asset(
                   "assetflipkart/headphone_recent.png",
-                  height: 110,
+                  height: 170,
                   width: 110,
                   fit: BoxFit.contain,
                 ),
@@ -170,7 +170,7 @@ class _CartState extends State<Cart> {
             ),
 
             Column(
-              mainAxisAlignment: MainAxisAlignment.start,
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 ElevatedButton.icon(
                   onPressed: () {},
