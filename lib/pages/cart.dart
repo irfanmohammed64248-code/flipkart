@@ -169,23 +169,54 @@ class _CartState extends State<Cart> {
               ],
             ),
 
-            Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
+            Row(
               children: [
-                ElevatedButton.icon(
-                  onPressed: () {},
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.white,
-                    foregroundColor: Colors.black,
-                    elevation: 0,
-                    side: const BorderSide(color: Colors.grey),
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(4),
+                Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    ElevatedButton.icon(
+                      onPressed: () {},
+                      style: ElevatedButton.styleFrom(
+                        backgroundColor: Colors.white,
+                        foregroundColor: Colors.black,
+                        elevation: 0,
+                        side: const BorderSide(color: Colors.grey),
+                        shape: RoundedRectangleBorder(
+                          borderRadius: BorderRadius.circular(4),
+                        ),
+                      ),
+                      icon: const Icon(Icons.expand_more, size: 18),
+                      label: const Text("QTY : 1"),
                     ),
-                  ),
-                  icon: const Icon(Icons.expand_more, size: 18),
-                  label: const Text("QTY : 1"),
+                  ],
                 ),
+                SizedBox(width: 5),
+               RichText(
+  text: TextSpan(
+    style: const TextStyle(
+      fontSize: 14,
+      color: Colors.black,
+    ),
+    children: [
+      const TextSpan(text: "Delivery by Tomorrow, Wed | "),
+      const TextSpan(
+        text: "Free delivery",
+        style: TextStyle(
+          color: Colors.green,
+          fontWeight: FontWeight.w600,
+        ),
+      ),
+      const TextSpan(
+        text: " ₹40",
+        style: TextStyle(
+          decoration: TextDecoration.lineThrough,
+          color: Colors.grey,
+        ),
+      ),
+    ],
+  ),
+),
+
               ],
             ),
 
